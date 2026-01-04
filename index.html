@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فاطمة رشيد - محللة بيانات</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- شريط التنقل -->
+  <nav class="main-nav">
+    <a href="#top">الرئيسية</a>
+    <a href="#about">عنّي</a>
+    <a href="#projects">المشاريع</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+
+  <!-- الهيرو -->
+  <header class="hero" id="top">
+
+    <img src="logo.png" alt="Data Logo" class="logo" />
+
+    <div class="hero-text">
+      <h1>فاطمة رشيد</h1>
+
+      <!-- نص الكتابة المتحركة + نص افتراضي عشان ما يكون فاضي -->
+      <p>
+        <span id="typing-text">محللة بيانات مهتمة بتحويل الأرقام إلى قصص.</span>
+        <span class="cursor">|</span>
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- عني -->
+    <section class="about" id="about">
+      <h2>عنّي كمحللة بيانات 📊</h2>
+
+      <ul>
+        <li>📈 تحليل البيانات باستخدام Excel وGoogle Sheets</li>
+        <li>💻 أساسيات Python (Pandas – NumPy)</li>
+        <li>📊 إنشاء لوحات معلومات باستخدام Power BI</li>
+      </ul>
+
+      <p style="margin-top: 1rem;">
+        مثال: تحليل بيانات مبيعات لمعرفة أكثر المنتجات طلبًا واقتراح تحسينات لزيادة الإيرادات.
+      </p>
+
+      <div class="skills-tags">
+        <span>Excel Lover 💚</span>
+        <span>Power BI 📊</span>
+        <span>Python 🐍</span>
+        <span>Problem Solver 💡</span>
+      </div>
+    </section>
+
+    <!-- المشاريع -->
+    <section class="projects" id="projects">
+      <h2>مشاريعي في تحليل البيانات 📊</h2>
+
+      <div class="project-card">
+        <h3>تحليل بيانات المبيعات</h3>
+        <p>
+          تحليل شامل لتحديد المواسم الأقوى ومؤشرات الأداء مثل الإيرادات ومتوسط قيمة الطلب.
+        </p>
+        <ul>
+          <li>✔ تنظيف البيانات</li>
+          <li>✔ استخراج المؤشرات</li>
+          <li>✔ تصميم Dashboard</li>
+        </ul>
+        <p><strong>الأدوات:</strong> Excel – Power BI</p>
+      </div>
+
+      <div class="project-card">
+        <h3>تحليل رضا العملاء</h3>
+        <p>
+          دراسة نتائج استبيان العملاء لاستخلاص نقاط التحسين وقياس مستوى الرضا عن الخدمات.
+        </p>
+        <ul>
+          <li>✔ تحليل الاستبيانات</li>
+          <li>✔ استخراج Insights</li>
+          <li>✔ عرض النتائج بصريًا</li>
+        </ul>
+        <p><strong>الأدوات:</strong> Python – Google Sheets</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- تواصل -->
+  <footer class="contact" id="contact">
+    <h2>تواصل معي</h2>
+    <p>يسعدني تواصلك بخصوص فرص تحليل البيانات أو التعاون في مشاريع 👩🏻‍💻</p>
+
+    <!-- رابط بريد -->
+    <a href="fatmarasheed22@gmail.com" class="contact-link">
+      راسلني عبر البريد الإلكتروني
+    </a>
+
+    <!-- زر الترحيب -->
+    <button id="hello-btn"> مرحباً!</button>
+
+    <!-- نموذج تواصل (الخانة التي تريدينها) -->
+    <form class="contact-form" id="contact-form">
+      <div class="form-row">
+        <label for="name">الاسم</label>
+        <input type="text" id="name" placeholder="اكتب اسمك هنا" />
+      </div>
+
+      <div class="form-row">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" placeholder="example@email.com" />
+      </div>
+
+      <div class="form-row">
+        <label for="message">رسالتك</label>
+        <textarea id="message" rows="3" placeholder="كيف أقدر أساعدك؟"></textarea>
+      </div>
+
+      <button type="submit" class="form-submit">إرسال الرسالة</button>
+    </form>
+  </footer>
+
+  <!-- زر رجوع للأعلى -->
+  <button id="to-top" class="to-top">⬆</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
